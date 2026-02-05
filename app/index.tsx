@@ -97,7 +97,7 @@ export default function Home() {
           </View>
         </View>
       <View style={Styles.footer}>
-        <Text style={Styles.footerText}>© 2026 ImpactoNews. Todos os direitos reservados.</Text>
+        <Text style={Styles.footerText}>© 2026 ImpactoNews. Todos os direitos reservados. Última atualização em 05/02/2026.</Text>
       </View>
       </ScrollView>
 
